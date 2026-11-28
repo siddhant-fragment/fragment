@@ -8,7 +8,7 @@ fragment.dev: "the financial system for agents." A double-entry ledger API (sche
 ## Thesis to measure
 If a company owes money to its users (prepaid credits, wallet balances, marketplace payouts, agent spend), it needs a ledger. The best time to sell is when it posts a job to BUILD one: a payments/billing/ledger engineer, or "double-entry"/"reconciliation"/"billing infrastructure"/"metering" inside an engineer's job description.
 
-## Output: one JSON object per line, fields exactly (read /Users/siddhanttiwary/Downloads/fragment-prospects/prospects/model.py)
+## Output: one JSON object per line, fields exactly (read /Users/siddhanttiwary/Downloads/fragment/prospects/model.py)
 company, domain, person, title, linkedin, segment, money_held, ledger_hiring, hiring_evidence, agents_move_money, ai_native, stage, stage_note, team_size, ledger_today, warm_path, why_now, first_note, sources
 
 - segment: fintech | marketplace | vertical-ai | ai-infra | other
@@ -24,6 +24,6 @@ company, domain, person, title, linkedin, segment, money_held, ledger_hiring, hi
 - sources: URLs proving the person, the money held, and the job post.
 
 ## Skip
-Anything in /Users/siddhanttiwary/Downloads/fragment-prospects/data/exclusions.json, ledger/billing/payment-infra companies (competitors), late-stage companies, and companies that hold no money for others.
+Anything in /Users/siddhanttiwary/Downloads/fragment/data/exclusions.json, ledger/billing/payment-infra companies (competitors), late-stage companies, and companies that hold no money for others.
 
 Aim for 12-15 well-sourced rows. Leave fields null/unknown rather than guess; say what you could not verify. Write rows to the file named in your task, then reply with a 5-line summary.

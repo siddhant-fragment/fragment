@@ -1,4 +1,4 @@
-# fragment-prospects
+# fragment
 
 Which companies need [Fragment](https://fragment.dev)'s ledger now? A small, rerunnable prospect model built for my open application to Fragment (Siddhant Tiwary, [siddhanttiwary.com](https://siddhanttiwary.com)).
 
