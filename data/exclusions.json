@@ -1,0 +1,61 @@
+{
+  "_note": "Exact names only.",
+  "fragment_customers": [
+    "Ramp",
+    "Whop",
+    "BILL",
+    "Pleo",
+    "Odyssey",
+    "Basic Capital",
+    "AtoB",
+    "Nomos"
+  ],
+  "competitors": [
+    "Fragment",
+    "Modern Treasury",
+    "Formance",
+    "Twisp",
+    "TigerBeetle",
+    "Orb",
+    "Metronome",
+    "Lago",
+    "Stigg",
+    "Increase",
+    "Column",
+    "Unit",
+    "Treasury Prime",
+    "Synctera",
+    "Stripe",
+    "Paid",
+    "Flexprice",
+    "Autumn",
+    "Natural",
+    "Sapiom",
+    "Crossmint",
+    "Skyfire",
+    "Payman",
+    "Catena Labs"
+  ],
+  "late_stage": [
+    "Brex",
+    "Mercury",
+    "Gusto",
+    "Deel",
+    "Rippling",
+    "Coinbase",
+    "Instacart",
+    "DoorDash",
+    "Airbnb",
+    "Faire",
+    "OpenAI",
+    "Anthropic",
+    "Lovable",
+    "Higgsfield",
+    "Alpaca",
+    "Zip",
+    "Legora"
+  ],
+  "acquired": [
+    "OpenRouter"
+  ]
+}
